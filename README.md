@@ -1,3 +1,3 @@
 # CurseForge images
 
-Images for the CurseForge pages of Elementary Power and Timeless Second.
+Images for the CurseForge pages of Elementary Power, Timeless Second and Down to the Bone.
